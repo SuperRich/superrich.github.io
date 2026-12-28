@@ -2,6 +2,7 @@
 title: "Taking Up Boxing at Gosforth Gym Group"
 date: 2025-05-27
 categories: personal
+published: false
 ---
 
 Following the success of Zepp and my smartwatch, I've decided to take up a new challenge: boxing at Gosforth Gym Group.
