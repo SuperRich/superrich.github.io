@@ -75,3 +75,7 @@ exclude:
   - vendor/cache/
   - vendor/gems/
   - vendor/ruby/
+  - about.markdown
+  - personal.markdown
+  - richcode-podcast.markdown
+  - coaching.markdown
