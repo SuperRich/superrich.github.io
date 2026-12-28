@@ -1138,3 +1138,49 @@ pre {
     color: #ffffff;
   }
 } 
+// Editorial refresh for the developer blog
+body { background: #f7f5ef; color: #202a29; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+.wrapper { max-width: 1080px; padding: 0 32px; box-sizing: border-box; }
+.site-header { background: #f7f5ef; border-top: 4px solid #bf5e40; border-bottom: 1px solid #d8d8ce; box-shadow: none; min-height: 0; }
+.site-header::before { content: none; }
+.site-header .wrapper { display: flex; align-items: center; justify-content: space-between; min-height: 76px; }
+.site-header .site-title, .site-header .site-title:visited { color: #202a29; font-family: Georgia, serif; font-size: 24px; font-weight: 700; letter-spacing: -0.03em; line-height: 1; float: none; }
+.site-header .site-title:hover { color: #a84d32; text-decoration: none; }
+.site-nav { position: static; float: none; background: transparent; border: 0; line-height: normal; }
+.site-nav label, .site-nav .nav-trigger { display: none; }
+.site-nav .trigger { display: block; padding: 0; }
+.site-nav .page-link, .site-nav .page-link:visited { color: #394944; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; line-height: 1; }
+.site-nav .page-link:hover { color: #a84d32; text-decoration: none; }
+.page-content { padding: 76px 0 100px; background: transparent; }
+.post .post-header { margin-bottom: 44px; }
+.post .post-title { color: #202a29; font-family: Georgia, serif; font-weight: 400; letter-spacing: -0.045em; line-height: 1.06; }
+.post:not(.h-entry) .post-header::before { content: "A JOURNAL BY RICHARD HUNTER"; display: block; color: #a84d32; font-size: 11px; font-weight: 700; letter-spacing: 0.18em; margin-bottom: 20px; }
+.post:not(.h-entry) .post-title { font-size: clamp(48px, 7vw, 78px); margin: 0; }
+.post:not(.h-entry) .post-header { padding-bottom: 40px; border-bottom: 1px solid #aeb9ae; }
+.dev-posts .post-list { display: block; list-style: none; margin: 0; padding: 0; }
+.dev-posts .post-list > li { display: grid; grid-template-columns: 165px minmax(0, 1fr); column-gap: 32px; padding: 34px 0 38px; margin: 0; border: 0; border-bottom: 1px solid #d8d8ce; border-radius: 0; background: transparent; box-shadow: none; overflow: visible; }
+.dev-posts .post-list > li::before { content: none; }
+.dev-posts .post-list > li:hover { transform: none; box-shadow: none; border-color: #aeb9ae; }
+.post-meta::before { content: none; }
+.dev-posts .post-list .post-meta { grid-column: 1; grid-row: 1 / span 2; color: #65716b; font-size: 12px; font-weight: 600; letter-spacing: 0.05em; padding-top: 8px; }
+.dev-posts .post-list h3 { grid-column: 2; margin: 0 0 12px; }
+.dev-posts .post-list .post-link { display: inline; margin: 0; color: #202a29; font-family: Georgia, serif; font-size: clamp(26px, 3vw, 36px); font-weight: 400; letter-spacing: -0.03em; line-height: 1.2; }
+.dev-posts .post-list .post-link::after { content: " ↗"; color: #b75c40; font-family: sans-serif; font-size: 0.55em; vertical-align: 0.18em; }
+.dev-posts .post-list .post-link:hover { color: #a84d32; text-decoration: none; }
+.dev-posts .post-list p { grid-column: 2; max-width: 640px; color: #56635e; font-size: 16px; line-height: 1.65; margin: 0; }
+.post.h-entry { max-width: 720px; margin: 0 auto; }
+.post.h-entry .post-header { margin-bottom: 42px; padding-bottom: 30px; border-bottom: 1px solid #d8d8ce; }
+.post.h-entry .post-header::before { content: "DEVELOPER BLOG"; display: block; color: #a84d32; font-size: 11px; font-weight: 700; letter-spacing: 0.18em; margin-bottom: 22px; }
+.post.h-entry .post-title { font-size: clamp(42px, 6vw, 66px); margin: 0 0 24px; }
+.post.h-entry .post-meta { color: #65716b; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; margin: 0; }
+.post.h-entry .post-content { color: #293431; font-size: 18px; line-height: 1.8; }
+.post.h-entry .post-content p { margin: 0 0 1.5em; }
+.post.h-entry .post-content h2, .post.h-entry .post-content h3 { color: #202a29; font-family: Georgia, serif; font-weight: 400; letter-spacing: -0.03em; line-height: 1.2; margin: 1.8em 0 0.6em; }
+.post-content a { color: #9b482f; text-decoration: underline; text-underline-offset: 3px; }
+.post-content img { max-width: 100%; height: auto; }
+.post-content pre { overflow-x: auto; padding: 1.2em; border: 1px solid #d8d8ce; border-radius: 4px; background: #eeeee7; }
+.post-content blockquote { border-left: 3px solid #bf5e40; color: #56635e; padding-left: 1.25em; }
+.site-footer { background: transparent; border-top: 1px solid #d8d8ce; color: #65716b; padding: 28px 0 40px; }
+.site-footer p { color: #65716b; font-size: 13px; line-height: 1.6; }
+a:focus-visible { outline: 2px solid #a84d32; outline-offset: 4px; }
+@media (max-width: 600px) { .wrapper { padding: 0 22px; } .site-header .wrapper { min-height: 66px; } .site-header .site-title { font-size: 21px; } .page-content { padding: 50px 0 70px; } .post:not(.h-entry) .post-header { padding-bottom: 28px; margin-bottom: 12px; } .dev-posts .post-list > li { display: block; padding: 28px 0; } .dev-posts .post-list .post-meta { display: block; margin-bottom: 12px; padding: 0; } .dev-posts .post-list h3 { margin-bottom: 10px; } .post.h-entry .post-content { font-size: 17px; line-height: 1.75; } }
