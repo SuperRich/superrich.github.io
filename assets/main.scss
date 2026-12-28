@@ -1190,3 +1190,5 @@ a:focus-visible { outline: 2px solid #a84d32; outline-offset: 4px; }
 .site-header .site-title:hover, .site-header .site-nav .page-link:hover { color: #a84d32 !important; -webkit-text-fill-color: #a84d32 !important; }
 .post.h-entry .post-meta time { margin-right: 0.35em; }
 .post.h-entry .post-meta .p-author { margin-left: 0.35em; }
+
+@media (max-width: 768px) { .site-header .site-nav label[for="nav-trigger"] { background: #f2eee8 !important; border: 1px solid #d8d8ce !important; border-radius: 4px !important; } .site-header .site-nav label[for="nav-trigger"]:hover { background: #eae5dc !important; transform: none; } .site-header .site-nav .menu-icon > svg { fill: #202a29 !important; } .site-header .site-nav .trigger { background: #f6f3ee !important; border: 1px solid #d8d8ce !important; border-radius: 4px !important; box-shadow: 0 8px 24px rgba(32, 42, 41, .12) !important; } }
