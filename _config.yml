@@ -79,3 +79,5 @@ exclude:
   - personal.markdown
   - richcode-podcast.markdown
   - coaching.markdown
+
+  - corner/
