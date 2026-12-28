@@ -1,49 +1,31 @@
 ---
-layout: home
-show_posts: true
-list_title: "Latest Posts"
+layout: page
+title: Developer Blog
+permalink: /
 ---
 
-<div class="hero-section">
-  <div class="hero-content">
-    <h1 class="hero-title">Richard Hunter</h1>
-    <p class="hero-subtitle">Advanced .NET Developer & AI Development Specialist</p>
-    <p class="hero-description">Passionate about cutting-edge technology, personal development, and sharing knowledge through coaching and podcasting.</p>
-    <div class="hero-cta">
-      <a href="/coaching/" class="btn btn-primary">Book Coaching Session</a>
-      <a href="/richcode-podcast/" class="btn btn-secondary">Listen to Podcast</a>
-    </div>
-  </div>
-</div>
 
-<div class="features-section">
-  <div class="features-grid">
-    <div class="feature-card">
-      <div class="feature-icon">💻</div>
-      <h3>Development Expertise</h3>
-      <p>Advanced .NET developer with extensive experience in modern software development practices and AI integration.</p>
-      <a href="/dev/" class="feature-link">View Projects →</a>
-    </div>
-    
-    <div class="feature-card">
-      <div class="feature-icon">🎙️</div>
-      <h3>RichCode Podcast</h3>
-      <p>Inspiring conversations with developers, entrepreneurs, and tech enthusiasts sharing their journey and insights.</p>
-      <a href="/richcode-podcast/" class="feature-link">Listen Now →</a>
-    </div>
-    
-    <div class="feature-card">
-      <div class="feature-icon">🚀</div>
-      <h3>Professional Coaching</h3>
-      <p>Personalised mentoring for junior developers and professionals looking to advance their careers in tech.</p>
-      <a href="/coaching/" class="feature-link">Learn More →</a>
-    </div>
-    
-    <div class="feature-card">
-      <div class="feature-icon">🥊</div>
-      <h3>Personal Journey</h3>
-      <p>Follow my adventures in fitness, technology, and personal growth as I explore new challenges and experiences.</p>
-      <a href="/personal/" class="feature-link">Read Stories →</a>
-    </div>
-  </div>
+<div class="dev-posts">
+  {% if site.posts.size > 0 %}
+    <ul class="post-list">
+      {% for post in site.posts %}
+        {% if post.categories contains "dev" %}
+          <li>
+            {% assign date_format = site.minima.date_format | default: "%b %-d, %Y" %}
+            <span class="post-meta">{{ post.date | date: date_format }}</span>
+            <h3>
+              <a class="post-link" href="{{ post.url | relative_url }}">
+                {{ post.title | escape }}
+              </a>
+            </h3>
+            {% if post.description %}
+              <p>{{ post.description }}</p>
+            {% else %}
+              <p>{{ post.excerpt | strip_html | truncate: 160 }}</p>
+            {% endif %}
+          </li>
+        {% endif %}
+      {% endfor %}
+    </ul>
+  {% endif %}
 </div>
