@@ -23,7 +23,7 @@ I chose distilling an LLM as the test lesson. It came out too technical. I want 
 
 ## How I've been trying it
 
-TakeOne is separate from HeyGen. The app uses Python, FastAPI and JavaScript; I've been working with my recordings, a portrait and motion references. I haven't settled on one combination. For voice I've tried Qwen3-TTS, Pocket TTS, ZipVoice and Chatterbox Turbo. For the presenter I've tried Ditto, Anipixa and a fitted 3D presenter.
+I'm running TakeOne on my Mac and using RunPod, a cloud GPU service, for some tests. TakeOne is separate from HeyGen. The app uses Python, FastAPI and JavaScript; I've been working with my recordings, a portrait and motion references. I haven't settled on one combination. For voice I've tried Qwen3-TTS, Pocket TTS, ZipVoice and Chatterbox Turbo. For the presenter I've tried Ditto, Anipixa and a fitted 3D presenter.
 
 There are a few ways to check the voice. Whisper and other speech recognition comparisons help check the words. Speaker embeddings compare the generated voice with my recording. They can't tell me whether it actually sounds like me, though. I still have to listen.
 
@@ -31,11 +31,11 @@ I've also tried MuseTalk and custom phonetic timing for lip sync, with FFmpeg br
 
 ## RunPod
 
-RunPod did work. On an RTX 4090 I used a 7.05-second recording, its matching words and a portrait to try Qwen3-TTS, VoxCPM2 and FlashHead Pro. The comparison footage stayed on the Mac. The strongest voice got three of five test lines exactly right. Facial motion ran at 8.25 fps against a 66.67 fps target, so there was still a way to go.
+For one test I used a RunPod RTX 4090 GPU with a 7.05-second voice recording, its matching words and a portrait. I tried Qwen3-TTS and VoxCPM2 for the voice and FlashHead Pro for animation. The strongest voice got three of five test lines exactly right. Facial motion ran at 8.25 frames per second against a 66.67 fps target, so there was still a way to go.
 
-A later GPU voice run generated test lines and lesson passages. I brought the files back to the Mac for two independent word checks and rendered the talking-avatar frames locally. VoxCPM2 scored closer to my recorded voice, but fewer passages passed both checks. The two TakeOne previews were 54 seconds for Qwen and 23 seconds for VoxCPM2.
+A later RunPod voice run generated speech for test lines and lesson passages. I brought the audio back to my Mac, checked the words with two independent speech-recognition tools and rendered the talking-avatar frames locally. VoxCPM2 scored closer to my recorded voice, but fewer passages passed both word checks. The two TakeOne previews were 54 seconds for Qwen and 23 seconds for VoxCPM2.
 
-I also compared a local CPU test. A two-minute Pocket TTS and custom-presenter render took about 67 seconds. Speed is useful, but it doesn't fix the voice or the movement.
+I also tested a two-minute render on my Mac's CPU, using Pocket TTS and a custom presenter. It took about 67 seconds. Speed is useful, but it doesn't fix the voice or the movement.
 
 ## Looking at HeyGen
 
