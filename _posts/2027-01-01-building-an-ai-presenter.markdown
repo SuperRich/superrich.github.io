@@ -9,11 +9,11 @@ I've been building apps during Christmas. I've given this a go today using Skydi
 
 Here's a still and a short example from the current test.
 
-e.<img width="885" height="1187" alt="Screenshot 2027-01-01 at 18 04 21" src="https://github.com/user-attachments/assets/8ebeaad6-26ba-4479-b562-b0d5396b5011" />
+<img width="885" height="1187" alt="TakeOne AI presenter" src="/assets/Screenshot%202027-01-01%20at%2018.04.21.png" />
 
 
 
-<video controls width="480" src="https://github.com/user-attachments/assets/899d2eee-c139-4afe-a27e-30ee42407acd"></video>
+<video controls width="480" src="/assets/Rich%20-%20Newcastle%20voice%20test.mp4"></video>
 
 
 
