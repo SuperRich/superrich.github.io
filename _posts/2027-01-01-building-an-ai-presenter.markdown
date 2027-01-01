@@ -17,7 +17,7 @@ Here's a still and a short example from the current test.
 
 
 
-That looks like me, but the voice is just not quite right. It sounds a bit Scottish rather than Geordie, and it's too polished. It misses the "you know" and "like" I naturally say. The shoulders are stiff as well, which makes the avatar look robotic.
+That looks like me, but the voice is just not quite right. It sounds a bit Scottish rather than Geordie, and it's too polished. It misses the "you know" I naturally say and the "like" I sometimes put at the end of a sentence. The shoulders are stiff as well, which makes the avatar look robotic.
 
 I chose distilling an LLM as the test lesson. It came out too technical. I want to go back to basics and try something closer to ten minutes rather than half an hour.
 
