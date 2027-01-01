@@ -1,0 +1,20 @@
+<svg viewBox="0 0 240 152" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="voice-lines" patternUnits="userSpaceOnUse" width="4" height="4">
+      <path d="M0 4 4 0" stroke="currentColor" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <circle cx="111" cy="74" r="57" fill="#e8794b"/>
+  <g stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M24 43V23h21m150 0h21v20M24 109v20h21m150 0h21v-20" stroke-width="2"/>
+    <path d="M12 78v4m6-9v13m6-26v40m6-32v24m6-18v11m6-37v66m6-58v47m6-36v26m6-20v12m6-25v38m6-30v24m6-18v12m91-12v12m6-22v34m6-42v47m6-36v24m6-16v8m6-35v62m6-50v39m6-30v18m6-14v8m6-18v26m6-20v14" stroke-width="2.3"/>
+    <path d="M65 130q2-13 14-18l22-9 2-14Q84 65 95 45q4-14 27-14 28 3 25 29l-1 7 8 10-9 4q1 17-6 17l-10-1v10l24 11q9 5 10 12Z" fill="#f9e3c6" stroke-width="2.2"/>
+    <path d="M66 130q2-13 14-18l20-8 7-7 18 18 5-13 9 9q21 6 25 19Z" fill="currentColor"/>
+    <path d="M105 100l6 23 11-8 6 9 5-17m-29 1-20 13m23-8-18 14m47-12 17 11" stroke="#f9e3c6" stroke-width="1.2"/>
+    <path d="M103 89Q88 74 90 52l-5-3 6-2q-6-5 5-12l6-8 2 5q10-11 28-5l-3 2q15-1 20 13l3-1q0 12-11 15l-4-7q-7 7-18 6l-1 12-6 5q-7-12-10-3-1 7 6 10l-4 10Z" fill="currentColor" stroke-width="2"/>
+    <path d="M133 63q6-4 11-1m-8 5h5m-2 0v2m3 18h5m-39-7q5 16 21 17m-23-26 4 4" stroke-width="1.7"/>
+    <path fill="url(#voice-lines)" d="M111 80q11 11 24 10l10-3q-1 12-8 11-22 0-26-18ZM112 91l17 7v9z"/>
+    <path d="M94 52q3-12 12-15m1 5q13-12 27-5m-14 9q9-4 20-3M99 62l-3 3" stroke="#f9e3c6" opacity=".68"/>
+  </g>
+  <circle cx="39" cy="37" r="5" fill="#b73f1d"/>
+</svg>

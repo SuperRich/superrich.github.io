@@ -1,0 +1,13 @@
+<svg aria-hidden="true" class="icon {{ include.name }}" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  {% case include.name %}
+  {% when "external" %}<path d="M5 19 19 5M6 5h13v13"/>
+  {% when "rss" %}<circle cx="5" cy="19" r="1.5" fill="currentColor"/><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/>
+  {% when "up" %}<path d="M12 20V4m-7 7 7-7 7 7"/>
+  {% when "right" %}<path d="M3 12h18m-8-8 8 8-8 8"/>
+  {% when "left" %}<path d="M21 12H3m8-8-8 8 8 8"/>
+  {% when "moon" %}<path d="M20.9 14A9.2 9.2 0 0 1 10 3.1 9.2 9.2 0 1 0 20.9 14Z"/>
+  {% when "sun" %}<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>
+  {% when "headphones" %}<path d="M3 14v-2a9 9 0 0 1 18 0v2"/><rect x="3" y="12" width="5" height="9" rx="2"/><rect x="16" y="12" width="5" height="9" rx="2"/>
+  {% when "stop" %}<rect x="5" y="5" width="14" height="14" rx="2" fill="currentColor"/>
+  {% endcase %}
+</svg>

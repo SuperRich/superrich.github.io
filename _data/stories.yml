@@ -1,0 +1,10 @@
+# Optional archive art and standfirst, keyed by the post slug.
+building-an-ai-presenter:
+  art: presenter
+  summary: "Can I build a video presenter that looks and sounds like me? My first tests with TakeOne, from voice cloning to lip sync."
+reading-my-first-post:
+  art: time
+  summary: "I used to compare AI tools inside my editor. Now I barely open it. What does that mean for the skills I’ve spent years learning?"
+vs-code-agent-mode-cursor-agentic-ai:
+  art: editor
+  summary: "I use Cursor at home and VS Code at work. Here’s how they compare on speed, model choice and the day-to-day experience of writing code."

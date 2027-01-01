@@ -1,35 +1,28 @@
 ---
 layout: default
 ---
-
-<div class="home">
-  {% if page.title %}
-    <h1 class="page-heading">{{ page.title }}</h1>
-  {% endif %}
-
-  {{ content }}
-
-  {% if page.show_posts and site.posts.size > 0 %}
-  <h2 class="post-list-heading">{{ page.list_title | default: "Posts" }}</h2>
-  <ul class="post-list">
-    {% for post in site.posts %}
-    <li>
-      {% assign date_format = site.minima.date_format | default: "%b %-d, %Y" %}
-      <span class="post-meta">{{ post.date | date: date_format }}</span>
-      <h3>
-        <a class="post-link" href="{{ post.url | relative_url }}">
-          {{ post.title | escape }}
-        </a>
-      </h3>
-      {% if post.description %}
-      <p>{{ post.description }}</p>
-      {% else %}
-      <p>{{ post.excerpt | strip_html | truncate: 160 }}</p>
-      {% endif %}
-    </li>
+<div class="intro">
+  <div>
+    <h1 class="post-title">{{ page.title | escape }}<span aria-hidden="true">.</span></h1>
+    <p>{{ site.description | escape }}</p>
+  </div>
+  {% include art/tyne.svg %}
+</div>
+<section aria-labelledby="latest">
+  <h2 class="kicker" id="latest">Latest posts</h2>
+  <ul class="stories post-content" role="list">
+    {% for post in site.categories.dev %}
+      {% assign story = site.data.stories[post.slug] %}
+      {% assign art = story.art | default: "editor" %}
+      <li class="story">
+        <div class="cover {{ art }}" aria-hidden="true">{% include art/{{ art }}.svg %}</div>
+        <div>
+          {% include meta.html post=post %}
+          <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+          <p>{% if story.summary %}{{ story.summary | escape }}{% else %}{{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 165 | escape }}{% endif %}</p>
+        </div>
+        {% include icon.html name="right" %}
+      </li>
     {% endfor %}
   </ul>
-
-  <p class="rss-subscribe">subscribe <a href="{{ "/feed.xml" | relative_url }}">via RSS</a></p>
-  {% endif %}
-</div> 
+</section>

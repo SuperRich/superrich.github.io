@@ -9,13 +9,12 @@ I've been building apps during Christmas. I've given this a go today using Skydi
 
 Here's a still and a short example from the current test.
 
-<img width="885" height="1187" alt="TakeOne AI presenter" src="/assets/Screenshot%202027-01-01%20at%2018.04.21.png" />
-
-
-
-<video controls width="480" src="/assets/Rich%20-%20Newcastle%20voice%20test.mp4"></video>
-
-
+<div class="presenter-media">
+  <img width="885" height="1187" alt="TakeOne AI presenter" src="/assets/Screenshot%202027-01-01%20at%2018.04.21.png" />
+  <video controls playsinline preload="metadata" aria-label="TakeOne voice and animation test" width="480" src="/assets/Rich%20-%20Newcastle%20voice%20test.mp4">
+    <track kind="captions" srclang="en" label="English" src="/assets/takeone-en.vtt" default>
+  </video>
+</div>
 
 That looks like me, but the voice is just not quite right. It sounds a bit Scottish rather than Geordie, and it's too polished. It misses the "you know" I naturally say and the "like" I sometimes put at the end of a sentence. The shoulders are stiff as well, which makes the avatar look robotic.
 

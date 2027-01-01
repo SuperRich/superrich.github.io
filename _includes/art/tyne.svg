@@ -1,0 +1,97 @@
+<svg class="tyne" viewBox="0 0 620 258" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <pattern id="hatch" width="3.5" height="3.5" patternUnits="userSpaceOnUse">
+      <path d="M0 4 4 0" stroke="currentColor" stroke-width=".8"/>
+    </pattern>
+    <pattern id="windows" width="6" height="9" patternUnits="userSpaceOnUse">
+      <path stroke="currentColor" stroke-width="2.6" d="M2 1v5"/>
+    </pattern>
+    <pattern id="truss" width="10" height="6" patternUnits="userSpaceOnUse">
+      <path stroke="currentColor" d="m0 0 5 6 5-6" stroke-width="1.5"/>
+    </pattern>
+    <g id="houses" stroke="currentColor" fill="var(--paper)">
+      <path d="M0 35V8h7V4h4v4h6V1h23v5h8v5h8V8h18V0h22v7h5v28Z"/>
+      <path d="M0 35V12h17V6h21v6h17v2h18V4h22v8h5v23Z" fill="url(#windows)"/>
+      <path d="M16 8v27M38 0v35m18-24v24M73 8v27M96 7v28M0 18h99M16 9h22m35 0h23" stroke-width="1.5"/>
+      <path d="M0 30h100v5H0zM0 8l3-4h10l4 4M39 6l3-5 6 5m11 2 9-8 7 8" fill="currentColor"/>
+    </g>
+    <g id="pier" stroke="currentColor">
+      <path fill="var(--paper)" stroke-width="1.6" d="M0 0h23l5 4v81l3 6v9H-3v-9l3-6Z"/>
+      <path fill="url(#hatch)" d="M1 2h21v85H1z"/>
+      <path fill="currentColor" d="m22 1 6 3v81l3 6h-9ZM-3 94h34v6H-3z"/>
+      <path d="M0 3h25M0 6h26M0 84h27M0 87h28M0 45h25M0 69h26M-3 91h34"/>
+      <path d="M4 9v32M9 9v32m5-32v32m5-32v32M4 70v10m5-10v10m5-10v10m5-10v10" stroke-width="2.6"/>
+    </g>
+    <g id="arch" stroke="currentColor" stroke-linejoin="round">
+      <path d="M151 171Q309 -99 467 171Q309 -53 151 171Z" stroke-width="4"/>
+      <path stroke-width="1.9" d="m154 167 20-24 1-10 8-1 1-10 11-3v-12l11 1 1-13 12 2 1-18 12 5 2-17 13 9 1-20 14 13 1-21 14 16 1-23 15 18 1-22 15 22 15-22 1 22 15-18 1 23 14-16 1 21 14-13 1 20 13-9 2 17 12-5 1 18 12-2 1 13 11-1v12l11 3 1 10 8 1 1 10 20 24"/>
+      <path stroke-width="1.5" d="M184 130v17m12-30v30m12-42v42m12-53v53m13-62v62m14-72v72m15-79v79m15-85v85m16-87v87m16-88v88m16-87v87m16-85v85m15-79v79m15-72v72m14-62v62m13-53v53m12-42v42m12-30v30m12-17v17"/>
+    </g>
+    <g id="bird" stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
+      <path d="M0 0q6 0 9 5 3-7 10-8"/>
+    </g>
+    <linearGradient id="shore">
+      <stop stop-color="white" stop-opacity="0"/><stop offset=".13" stop-color="white"/>
+      <stop offset=".89" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="edges"><rect width="620" height="258" fill="url(#shore)"/></mask>
+  </defs>
+  <g mask="url(#edges)">
+    <circle cx="418" cy="87" r="68" fill="var(--sun)"/>
+    <path stroke="var(--paper)" opacity=".45" d="M386 56h104m-53 3h56M336 85h52m-77 3h115m-92 4h54m40 21h74m-49 4h58m-190 9h161" stroke-width="2"/>
+    <g stroke="currentColor" opacity=".36" stroke-linecap="round">
+      <path d="M62 82h60m-17-4h44m-63 8h71m-4-11h24M21 118h52m-33 4h31m417-62h55m-14-4h63m-92 9h68m-103 2h26m-267-30h25m-51 4h36M303 17h35m-45 4h16"/>
+    </g>
+    <use xlink:href="#bird" transform="translate(185 43) rotate(-9) scale(.86)"/>
+    <use xlink:href="#bird" transform="translate(211 26) scale(.62)"/>
+    <use xlink:href="#bird" transform="translate(155 54) scale(.53)"/>
+    <use xlink:href="#bird" transform="translate(507 82) scale(.61)"/>
+    <!-- Distant riverbank and High Level Bridge -->
+    <g stroke="currentColor" opacity=".55">
+      <path fill="currentColor" d="M32 182v-52h22v-10h9v11h28v-16h32v19h25v-10h27v27h44v-16h8v-8h5v8h16v9h16v-4h6V131h4v15h12v6h25v6h42v-10h20v-9h23v8h16v-17h14v7h23v32h111v18H32Z" opacity=".3"/>
+      <path d="m193 164 275 2m-275 4h270m-259 2h241" stroke-width="2"/>
+      <path fill="url(#truss)" d="M199 165h253v6H199z"/>
+      <path stroke-width="4" d="M260 171v21m32-21v21m32-21v21m32-21v21m32-21v21"/>
+      <path d="M260 184q16-24 32 0 16-24 32 0 16-24 32 0 16-24 32 0" stroke-width="2"/>
+    </g>
+    <!-- The cathedral lantern -->
+    <g stroke="currentColor" fill="var(--paper)">
+      <path d="M84 153v-46h2v-7h3v7h13v-7h3v7h2v46z" stroke-width="2"/>
+      <path d="M87 105q1-15 8-22 9 8 9 22M88 105l7-21 8 21m-8-21V68m-3 8h6" fill="none" stroke-width="2"/>
+      <path d="M88 111h15v32H88z" fill="url(#windows)"/>
+      <path d="M61 145v-16l12-8 11 8v16zm48 0v-30l6-7 7 7v30z" fill="url(#hatch)"/>
+      <path d="m72 120 1-14 2 14m38-11 2-21 1 21" fill="currentColor"/>
+    </g>
+    <use xlink:href="#houses" transform="translate(14 146) scale(.85 1.15)"/>
+    <use xlink:href="#houses" transform="translate(83 143) scale(.7 1.24)"/>
+    <use xlink:href="#houses" transform="translate(194 161) scale(.7 .8)"/>
+    <use xlink:href="#houses" transform="translate(375 166) scale(.79 .67)"/>
+    <use xlink:href="#houses" transform="translate(499 139) scale(1.2 1.45)"/>
+    <path d="M479 184v-30q10-37 46-41 8-12 34-8 30-3 61 55v24Z" stroke="currentColor" stroke-width="1.8" fill="var(--paper)"/>
+    <path d="M480 156q12-38 46-43 11-13 32-8 34 1 62 54v25H480z" fill="url(#hatch)"/>
+    <path d="M494 146q24-22 45-19m-35 25q34-32 97-13m-109 24q44-32 117-17m-108 23q44-25 111-16m-111 23q61-19 117-15m-93-48q-21 24-16 69m32-79q-23 21-19 80m34-78q-14 18-8 78m10-78q12 15 17 78m-5-76q17 22 21 74" stroke="currentColor" stroke-width="1.3"/>
+    <g fill="currentColor">
+      <path d="M0 182h253l24 9H0zm620-2H396l-18 10h242z"/>
+      <path d="M159 174h21v17h-21zm280 0h41v17h-41z"/>
+    </g>
+    <g opacity=".63"><use xlink:href="#arch" transform="translate(14 -5)"/></g>
+    <use xlink:href="#arch"/>
+    <g stroke="currentColor">
+      <path stroke-width="1" d="m183 125 13-6m10-25 15-4m12-23 14-4m16-16 15-5m15-6 15-5m16 5 15-4m16 15 15-5m14 25 16-6m12 33 13-6m10 35 15-5"/>
+      <path d="M22 145h560M31 142h529"/>
+      <path d="M51 143h499" stroke-width="4" stroke-dasharray="1 4"/>
+      <path d="M41 147h526M96 154h460" stroke-width="3.5"/>
+      <path d="M130 148h416v6H130z" fill="url(#truss)"/>
+      <path d="M187 157h245m-245 1h236" stroke-width=".7"/>
+      <path d="M106 154v30m-6-30 6 9 7-9m430 0v31m-7-31 7 10 8-10" stroke-width="3.5"/>
+    </g>
+    <use xlink:href="#pier" transform="translate(128 93)"/>
+    <use xlink:href="#pier" transform="translate(489 93) scale(-1 1)"/>
+    <!-- Broken reflections -->
+    <g stroke="currentColor" stroke-linecap="round">
+      <path d="M15 193h216m33-1h81m43 1h224m-388 2h35m-204 3h133m250 1h140m-227 0h49m-92-1h28m-215 5h63m293 0h87m-369 2h32m31 0h52m-8 4h38m32-4h43m-324 4h93m328 0h48m-372 5h62m190-1h105m-417 3h38m112-2h91m23 3h42m-261 2h75m250-1h32m-399 6h40m42-2h73m116 3h76m-44 4h57m-342-1h61m17-1h23m43 5h54m-194 1h64m40 7h78m48-6h76m-56 5h38m-188 4h28m46 3h57" stroke-width="1.4"/>
+      <path stroke-width="2.7" d="M101 196h76m-41 4h34m-31 6h38m-53 6h35m299-16h77m-79 5h31m-28 4h45m-67 5h28m2 5h23m-316 7h21m242-1h21"/>
+      <path stroke="var(--sun)" stroke-width="2.8" d="M371 195h63m-30 4h25m-49 3h66m-66 5h29m4 3h25m-66 3h25m5 4h41m-62 4h33m-18 5h27m-53 4h20m1 6h18"/>
+    </g>
+  </g>
+</svg>
